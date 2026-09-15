@@ -1,0 +1,46 @@
+name: Website CI and delivery
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - name: Unit, integration, and functional tests
+        run: npm test
+      - name: Publish tested website artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: energycore-website-${{ github.sha }}
+          path: |
+            index.html
+            styles.css
+            script.js
+            assets
+            firebase.json
+          if-no-files-found: error
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.FIREBASE_DEPLOY_ENABLED == 'true'
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Deploy live Firebase site
+        uses: FirebaseExtended/action-hosting-deploy@v0.11.0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_UNIVERSITY_ENERGYCORP }}
+          projectId: university-energycorp
+          channelId: live
