@@ -11,6 +11,20 @@ Set-Location "C:\JeanLoa\Universidad\Diseño de Experimentos de Ingeniería de S
 
 Abrir `http://localhost:4173`.
 
+## Pruebas y CI/CD
+
+Cada `push` y Pull Request ejecuta pruebas unitarias de estructura, pruebas de
+integración entre HTML, CSS, JavaScript y assets, y una prueba funcional que
+levanta el sitio por HTTP. GitHub Actions publica el sitio probado como
+artefacto. En `main`, el job de Firebase se ejecuta cuando la variable
+`FIREBASE_DEPLOY_ENABLED` vale `true` y existe el secret
+`FIREBASE_SERVICE_ACCOUNT_UNIVERSITY_ENERGYCORP`.
+
+```powershell
+npm ci
+npm test
+```
+
 ## Enlace a la aplicación
 
 Los botones **Probar EnergyCore** apuntan al inicio de sesión configurado en
