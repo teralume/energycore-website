@@ -117,7 +117,7 @@
       pricing: {
         eyebrow: "Clear plans, real room to grow",
         title: "Start with what fits. Scale when it matters.",
-        lead: "All prices are monthly and shown in Peruvian soles.",
+        lead: "Prices are monthly, in Peruvian soles. Each button opens sign-in. Choose your plan inside the app.",
         starterName: "Starter",
         starterText: "Focused essentials for a home or compact setup.",
         professionalName: "Professional",
@@ -170,6 +170,7 @@
         link: "Visit the university",
       },
       footer: {
+        agreement: "Academic service agreement",
         tagline: "Energy intelligence for every space.",
         by: "A product by",
         rights: "All rights reserved.",
@@ -287,7 +288,7 @@
       pricing: {
         eyebrow: "Planes claros, espacio real para crecer",
         title: "Empieza con lo adecuado. Escala cuando importe.",
-        lead: "Todos los precios son mensuales y se muestran en soles peruanos.",
+        lead: "Precios mensuales en soles. Cada botón abre el inicio de sesión. Elige tu plan dentro de la aplicación.",
         starterName: "Starter",
         starterText:
           "Funciones esenciales para un hogar o una configuración compacta.",
@@ -344,6 +345,7 @@
       },
       footer: {
         tagline: "Inteligencia energética para cada espacio.",
+        agreement: "Acuerdo de servicio académico",
         by: "Un producto de",
         rights: "Todos los derechos reservados.",
       },
