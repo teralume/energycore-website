@@ -169,6 +169,7 @@
         text: "EnergyCore is an academic software engineering project created by Teralume.",
         link: "Visit the university",
       },
+      demo: { title: "Explore EnergyCore in 73 seconds", description: "See the workspace, devices, routines, readings and reports. Spanish audio and captions." },
       footer: {
         agreement: "Academic service agreement",
         tagline: "Energy intelligence for every space.",
@@ -343,6 +344,7 @@
         text: "EnergyCore es un proyecto académico de ingeniería de software creado por Teralume.",
         link: "Visitar la universidad",
       },
+      demo: { title: "Recorre EnergyCore en 73 segundos", description: "Conoce el panel, los dispositivos, las rutinas, las lecturas y los reportes. Audio y subtítulos en español." },
       footer: {
         tagline: "Inteligencia energética para cada espacio.",
         agreement: "Acuerdo de servicio académico",
